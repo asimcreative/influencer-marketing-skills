@@ -1,0 +1,22 @@
+{
+  "name": "influencer-marketing-skills",
+  "version": "1.0.0",
+  "description": "Influencer marketing: finding and vetting creators, fake follower checks, outreach, rates, briefs, contracts, #ad disclosure and campaign ROI. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/influencer-marketing-skills/",
+  "repository": "https://github.com/asimcreative/influencer-marketing-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "influencer-marketing",
+    "influencer",
+    "creator-marketing"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "influencer-marketing-skills",
+  "title": "Influencer Marketing Skills",
+  "headline": "influencer marketing: finding and vetting creators, fake follower checks, outreach, rates, briefs, contracts, #ad disclosure and campaign ROI",
+  "description": "Influencer marketing agent skills: find, vet, brief, disclose, measure",
+  "intro": "Influencer Marketing Skills is a free, open-source collection of 17 agent skills for influencer marketing: finding and vetting creators, checking for fake followers, outreach emails and DMs, rate negotiation, briefs, contracts, #ad disclosure, tracking and campaign ROI reports. Each skill is a SKILL.md file that tells an agent what to ask first, the order of work, the traps to avoid and what to confirm with you before anything is sent or spent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For brand marketers, small business owners, agency staff and founders who work with creators on social platforms, blogs, podcasts or newsletters. You get a clear campaign plan, scored creator shortlists, checks for fake followers and brand safety, outreach drafts that respect consent, fair rate negotiation, briefs, contract and disclosure checklists, tracking set up before launch, and reports that say what the money actually did.",
+  "notice": "These skills are for education and planning. They are not legal advice. Advertising disclosure, consumer, contract and data protection rules differ by country and change over time, so check the current official guidance and have a qualified lawyer review contracts.",
+  "accent": "#6b1f4f",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "influencer-marketing",
+    "influencer",
+    "creator-marketing",
+    "creator-economy",
+    "social-media-marketing",
+    "instagram-marketing",
+    "tiktok-marketing",
+    "youtube-marketing",
+    "influencer-outreach",
+    "brand-partnerships",
+    "sponsored-content",
+    "affiliate-marketing",
+    "ugc",
+    "marketing-analytics",
+    "campaign-management"
+  ],
+  "tryFirst": [
+    {
+      "problem": "I want to work with influencers but don't know where to start or how much to spend",
+      "skill": "influencer-campaign-planner"
+    },
+    {
+      "problem": "How do I find micro influencers in my niche who actually fit my brand?",
+      "skill": "creator-shortlist-builder"
+    },
+    {
+      "problem": "This creator has lots of followers but I'm not sure they are real",
+      "skill": "audience-quality-audit"
+    },
+    {
+      "problem": "Do I need to put #ad on a post if we only sent free product?",
+      "skill": "sponsored-post-disclosure-check"
+    },
+    {
+      "problem": "A creator sent a contract and I don't know what the usage rights mean",
+      "skill": "influencer-contract-review"
+    },
+    {
+      "problem": "The campaign is over and my manager wants to know if it was worth it",
+      "skill": "influencer-results-report"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I know if an influencer has fake followers?",
+      "a": "No single number proves it. Look at several signals together: sudden follower jumps, engagement far from similar creators, generic or bot-like comments, and an audience in countries that do not match the content, then ask the creator for screenshots of their own audience insights."
+    },
+    {
+      "q": "How do you calculate influencer engagement rate?",
+      "a": "A common method is median engagement per post (likes plus comments, and saves and shares where visible) divided by followers, over the last 10 to 15 non-sponsored posts. Engagement divided by reach is more accurate but needs the creator's insights, and you should use the same formula for every creator you compare."
+    },
+    {
+      "q": "How much should I pay an influencer?",
+      "a": "There is no reliable standard rate: prices depend on platform, country, niche, format, usage rights and exclusivity, and they change. Get quotes for the same deliverables, work out the cost per 1,000 views from the creator's typical results, and compare it with what your goal can afford."
+    },
+    {
+      "q": "Do gifted products need to be disclosed as ads?",
+      "a": "In many countries, yes: regulators usually treat a free product as a material connection that viewers should be told about, even with no payment. The exact wording and rules differ by country, so check the current guidance from the consumer protection and advertising bodies where the creator and audience are."
+    },
+    {
+      "q": "What are usage rights in an influencer contract?",
+      "a": "Usage rights say where, for how long and in which countries the brand may reuse the creator's content, such as on its own pages, in paid ads or on its website. They are often priced separately from the post itself, so ask for only the rights you will use."
+    },
+    {
+      "q": "How do you measure the ROI of an influencer campaign?",
+      "a": "Set one goal and metric before launch, give each creator a tagged link and a unique code, record a baseline, then compare tracked results and total cost after the campaign. Report profit after product margin, not only revenue, and state what the tracking cannot capture."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "influencer-marketing-skills",
+  "description": "Influencer marketing: finding and vetting creators, fake follower checks, outreach, rates, briefs, contracts, #ad disclosure and campaign ROI. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "influencer-marketing-skills",
+      "source": "./",
+      "description": "Influencer marketing: finding and vetting creators, fake follower checks, outreach, rates, briefs, contracts, #ad disclosure and campaign ROI. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}
