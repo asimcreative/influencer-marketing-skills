@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/influencer-marketing-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills are for education and planning. They are not legal advice. Advertising disclosure, consumer, contract and data protection rules differ by country and change over time, so check the current official guidance and have a qualified lawyer review contracts.
 
 ## Install
